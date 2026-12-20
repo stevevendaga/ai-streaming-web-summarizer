@@ -1,4 +1,4 @@
-# Stream a website summary into Jupyter
+# Streaming AI summaries of web articles
 
 An HTTP fetch and HTML parser feed a streaming completion into a live Markdown display.
 
